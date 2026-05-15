@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Welcome to my blog! on Rohan Meagher</title>
+    <link>//localhost:1313/</link>
+    <description>Recent content in Welcome to my blog! on Rohan Meagher</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <copyright>© 2026 Rohan Meagher</copyright>
+    <lastBuildDate>Thu, 14 May 2026 00:00:00 +0000</lastBuildDate><atom:link href="//localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Evaluating Sim-to-Real Performance</title>
+      <link>//localhost:1313/projects/so-101-sim-to-real-vla/</link>
+      <pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate>
+      
+      <guid>//localhost:1313/projects/so-101-sim-to-real-vla/</guid>
+      <description>Exploring Sim-to-Real transfer with the SO-101 arm and various VLA models</description>
+      
+    </item>
+    
+    <item>
+      <title>Example Post</title>
+      <link>//localhost:1313/posts/example_post/</link>
+      <pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate>
+      
+      <guid>//localhost:1313/posts/example_post/</guid>
+      <description>An example post summary</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="//localhost:1313/posts/example_post/featured.jpg" />
+    </item>
+    
+    <item>
+      <title>Zero* Cost VLA Experimentation with Isaac Sim</title>
+      <link>//localhost:1313/projects/zero-cost-vla-experimentation/</link>
+      <pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate>
+      
+      <guid>//localhost:1313/projects/zero-cost-vla-experimentation/</guid>
+      <description>Exploring free* cloud based experimentation of SOTA VLA models.</description>
+      
+    </item>
+    
+  </channel>
+</rss>

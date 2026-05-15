@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on Rohan Meagher</title>
+    <link>//localhost:1313/posts/</link>
+    <description>Recent content in Posts on Rohan Meagher</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <copyright>© 2026 Rohan Meagher</copyright>
+    <lastBuildDate>Thu, 14 May 2026 00:00:00 +0000</lastBuildDate><atom:link href="//localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Example Post</title>
+      <link>//localhost:1313/posts/example_post/</link>
+      <pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate>
+      
+      <guid>//localhost:1313/posts/example_post/</guid>
+      <description>An example post summary</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="//localhost:1313/posts/example_post/featured.jpg" />
+    </item>
+    
+  </channel>
+</rss>
